@@ -1,0 +1,4 @@
+id,company_name,jurisdiction,country,industry,notes
+COMP-001,Apple Inc.,US-CA,US,Technology,Public company
+COMP-002,"Citibank, N.A.",US-NY,US,Banking,
+COMP-003,HSBC Holdings plc,GB,GB,Banking,Global banking group

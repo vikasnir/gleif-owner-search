@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gleif-owner-search"
+version = "0.1.0"
+description = "Resolve company names to GLEIF LEIs and export ownership trees rooted at the ultimate owner."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+  { name = "GitHub Copilot" }
+]
+dependencies = []
+
+[project.scripts]
+gleif-owner-search = "gleif_owner_search.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
